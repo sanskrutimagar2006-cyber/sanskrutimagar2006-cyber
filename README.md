@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm an IT Student 👋
 
-<!--
-**sanskrutimagar2006-cyber/sanskrutimagar2006-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT student interested in software development and learning new technologies.
 
-Here are some ideas to get you started:
+### 💻 Technologies I'm Learning
+- Python
+- Flask
+- MySQL
+- HTML
+- CSS
+- JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Projects
+- **VacciCare** – An AI-powered vaccination alert and public health chatbot built using Python, Flask, MySQL, HTML, CSS, and JavaScript.
+
+### 🎯 My Goals
+- Improve my programming skills.
+- Build practical projects.
+- Learn new technologies.
+- Contribute to software development.
+
+### 📫 Connect With Me
+- GitHub: You're already here!
+
+Thanks for visiting my profile! 😊
